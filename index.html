@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite Songs of All Time</title>
+    <link rel="icon" href="music favicon.png">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-style: italic;
+            color: #ff4fd8;
+            text-shadow: 0 0 10px #ff4fd8, 0 0 20px #ff4fd8;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px #ff4fd8, 0 0 20px #ff4fd8;
+            }
+            to {
+                text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+            }
+        }
+
+        div {
+            background: rgba(255, 255, 255, 0.05);
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 20px;
+            max-width: 500px;
+            box-shadow: 0 0 20px rgba(255, 0, 150, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        div:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.7);
+        }
+
+        img {
+            border-radius: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+        }
+
+        img:hover {
+            transform: scale(1.05) rotate(1deg);
+            box-shadow: 0 0 25px #ff4fd8, 0 0 40px #00ffff;
+        }
+
+        audio {
+            width: 80%;
+            margin-top: 15px;
+            filter: drop-shadow(0 0 5px #ff4fd8);
+        }
+
+        /* Custom audio controls (Chrome/Edge/Safari) */
+        audio::-webkit-media-controls-panel {
+            background-color: rgba(255, 255, 255, 0.08);
+            border-radius: 50px;
+        }
+
+        audio::-webkit-media-controls-play-button {
+            background-color: #ff4fd8;
+            border-radius: 50%;
+            transform: scale(1.2);
+        }
+
+        audio::-webkit-media-controls-play-button:hover {
+            background-color: #00ffff;
+        }
+
+        audio::-webkit-media-controls-timeline {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+        }
+
+        audio::-webkit-media-controls-current-time-display,
+        audio::-webkit-media-controls-time-remaining-display {
+            color: #fff;
+            text-shadow: 0 0 3px #ff4fd8;
+        }
+
+        p {
+            color: #ccc;
+        }
+
+        b {
+            color: #00ffff;
+        }
+    </style>
+</head>
+
+<body>
+    <h1><i>Click on the song poster to watch music video</i></h1>
+
+    <div>
+        <h2>Take Me to Church</h2>
+        <p><b>Hozier</b> is an Irish singer-songwriter known for his soulful voice and poetic lyrics.</p>
+        <a href="https://www.youtube.com/watch?v=MYSVMgRr6pw" target="_blank">
+            <img src="https://i.scdn.co/image/ab67616d0000b2737a9bf5f82e32d33d4503fe7b" alt="song poster" width="300" height="300">
+        </a>
+        <audio src="Take-Me-To-Church.mp3" controls autoplay muted loop></audio>
+        <p><b>“Take Me to Church”</b> uses church imagery to talk about love and humanity.</p>
+    </div>
+
+    <div>
+        <h2>Smooth Operator</h2>
+        <p><b>Sade</b> is a British-Nigerian singer known for her smooth, soulful voice.</p>
+        <a href="https://www.youtube.com/watch?v=4TYv2PhG89A" target="_blank">
+            <img src="https://i.ytimg.com/vi/tmZ9HOKXngE/maxresdefault.jpg" alt="song poster" width="300" height="300">
+        </a>
+        <audio src="02 - Smooth Operator.mp3" controls autoplay muted loop></audio>
+        <p><b>“Smooth Operator”</b> is a jazzy, mellow track about a mysterious heartbreaker.</p>
+    </div>
+
+    <div>
+        <h2>Just the Two of Us</h2>
+        <p><b>Bill Withers</b> was an American soul and R&B singer known for heartfelt hits.</p>
+        <a href="https://www.youtube.com/watch?v=otHg4X-5rVE" target="_blank">
+            <img src="https://image.iheart.com/WMG4/Thumb_Content/Full_PC/WMG/Jan12/011812/20120131_0117_13/603497983094/603497983094.jpg" alt="song poster" width="300" height="300">
+        </a>
+        <audio src="just the two of us.mp3" controls autoplay muted loop></audio>
+        <p><b>“Just the Two of Us”</b> is a romantic song about life’s simple joys.</p>
+    </div>
+
+    <div>
+        <h2>Happy Nation</h2>
+        <p><b>Ace of Base</b> is a Swedish pop group famous for catchy, upbeat tunes.</p>
+        <a href="https://www.youtube.com/watch?v=HWjCStB6k4o" target="_blank">
+            <img src="https://is3-ssl.mzstatic.com/image/thumb/Music114/v4/ce/4f/d5/ce4fd5c3-2455-5255-0699-c192ff05f13b/cover.jpg/1200x1200bf-60.jpg" alt="song poster" width="300" height="300">
+        </a>
+        <audio src="happ nation.mp3" controls autoplay muted loop></audio>
+        <p><b>“Happy Nation”</b> is about unity, peace, and hope for a better world.</p>
+    </div>
+
+    <div>
+        <h2>Stereo Love</h2>
+        <p><b>Edward Maya</b> is a Romanian DJ known for blending EDM with accordion riffs.</p>
+        <a href="https://www.youtube.com/watch?v=p-Z3YrHJ1sU" target="_blank">
+            <img src="https://i.scdn.co/image/ab67616d0000b2738290cf8dbeade5d6807826a5" alt="song poster" width="300" height="300">
+        </a>
+        <audio src="Stereo Love.mp3" controls autoplay muted loop></audio>
+        <p><b>“Stereo Love”</b> is a romantic, bittersweet dance hit.</p>
+    </div>
+</body>
+
+</html>
