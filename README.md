@@ -33,7 +33,7 @@ This project was created as a beginner-friendly HTML & CSS exercise to:
 ## 🚀 Live Demo
 
 *(Update the link once deployed via GitHub Pages)*  
-**Live Site:** [View Project](https://yourusername.github.io/music-world-html/)
+**Live Site:** [View Project](https://amr2007.github.io/MY_fav_songs/)
 
 ---
 
